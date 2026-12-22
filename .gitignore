@@ -1,0 +1,18 @@
+# Connect IQ build outputs & logs
+bin/
+*.prg
+*.iq
+*.log
+
+# Developer signing keys (nie wrzucaj prywatnego klucza)
+developer_key*
+*.der
+*.pem
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+!.vscode/tasks.json
+!.vscode/launch.json
